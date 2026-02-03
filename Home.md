@@ -7,7 +7,7 @@ is an application for M5Stack Tab5. It acts as a wrapper for ESP32C5 with [Proje
 
 ProjectZero is a modular Wi-Fi offensive and research toolkit for **Tab5**.
 
-IMG
+![IMG_8096](https://github.com/user-attachments/assets/011a0358-a3ed-4923-8d8c-d1fa88ff3c69)
 
 ⚠️ **Core firmware and attack logic remain unchanged.**  
 Only hardware control and UI workflow differ.
