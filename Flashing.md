@@ -23,10 +23,7 @@ The WEB FLASHER is the **fastest and safest** way to install ProjectZero.
 
 0. Clone this repo `git clone https://github.com/C5Lab/M5MonsterC5-Tab5`
 1. Enter the `binaries-esp32p4` folder in your terminal.
-2. Run the flashing script:
-```bash
-python flash_board.py
-```
+2. Run the flashing script: `python flash_board.py`
 
 ### MonsterC5 (ESP32-C5)
 
@@ -40,10 +37,7 @@ The ESP32-C5 should now be detected by the flasher.
 
 0. Clone this repo `git clone https://github.com/C5Lab/projectZero`
 1. Enter the `binaries-esp32c5` folder in your terminal.
-2. Run the flashing script:
-```bash
-python flash_board.py
-```
+2. Run the flashing script: `python flash_board.py`
 
 Watch the below for visual guidance.
 
