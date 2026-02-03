@@ -34,7 +34,6 @@ Only hardware control and UI workflow differ.
 
 - 📘 **[Guide](Guide)** – tutorials, screenshots, workflows
 - ⚙️ **[Flashing](Flashing)** – firmware installation & setup
-- ⚔️ **[Attacks](Attacks)** – detailed attack documentation
 
 ---
 
