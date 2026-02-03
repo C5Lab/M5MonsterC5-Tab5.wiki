@@ -17,8 +17,6 @@ The WEB FLASHER is the **fastest and safest** way to install ProjectZero.
 
 ## Manual
 
----
-
 ### Tab5
 
 0. Clone this repo `git clone https://github.com/C5Lab/M5MonsterC5-Tab5`
