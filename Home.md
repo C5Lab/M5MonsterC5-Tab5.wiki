@@ -32,7 +32,7 @@ Only hardware control and UI workflow differ.
 
 ## 🧭 Wiki Navigation
 
-- 📘 **[Guide](Guide)** – tutorials, screenshots, workflows
+- 📘 **[Guide](https://c5lab.github.io/M5MonsterC5-Tab5/tab.stories/)** – tutorials, screenshots, workflows
 - ⚙️ **[Flashing](Flashing)** – firmware installation & setup
 
 ---
