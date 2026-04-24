@@ -2,7 +2,7 @@
 
 The WEB FLASHER is the **fastest and safest** way to install ProjectZero.
  - [M5Stack Tab5 - Flasher](https://c5lab.github.io/M5MonsterC5-Tab5/janos_flash.html)
- - [MonsterC5 board - Flasher](https://c5lab.github.io/M5MonsterC5-Tab5/janos_flash.html)
+ - [MonsterC5 board (JanOS)- Flasher](https://c5lab.github.io/projectZero/janos_flash.html)
 
 ### Steps
 
